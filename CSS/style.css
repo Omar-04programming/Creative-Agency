@@ -1,0 +1,88 @@
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+:root{
+    --navbar-color:#061532;
+    --back-ground-color:#031732;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    color: white !important;
+}
+
+/* Start Navbar */
+.navbar{
+    background-color: var(--navbar-color);
+}
+.navbar .navbar-nav .nav-link {
+    color: #788998;
+    font-weight: 400;
+}
+
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:hover{
+    color: #b9bfc4;
+}
+.navbar-brand{
+    color: white !important;
+    font-size: 1.5rem;
+}
+.navbar-brand:hover{
+    color: white !important;
+}
+
+.navbar .navbar-toggler{
+    color: #788998 ;
+    font-size: 25px;
+    border-color: #788998 ;
+}
+
+
+
+/* Main */
+.landing{
+    background-image: linear-gradient(rgba(1, 9, 20, 0.764),rgba(0, 0, 0, 0.721)),url("../Images/programming.jpg");
+    min-height: calc(100vh - 78px);
+    background-size: cover;
+    background-position: center;
+}
+
+.landing a{
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: .5rem 1rem;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.landing a:hover{
+    background-color: white;
+    color: var(--back-ground-color);
+}
+
+
+/* Footer */
+footer{
+    background-color: var(--navbar-color);
+}
+
+/* maedia query */
+@media screen and (max-width: 900px) {
+    .landing h1 , .landing-serv h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+}
+@media screen and (min-width: 901px) {
+    .landing h1 ,.landing-serv h1{
+    font-size: 55px;
+    font-weight: 700;
+}
+}

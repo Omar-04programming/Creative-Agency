@@ -1,0 +1,53 @@
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+:root{
+    --navbar-color:#061532;
+    --back-ground-color:#031732;
+}
+
+
+/* Services page style */
+
+.landing-serv{
+    background-image: linear-gradient(rgba(1, 9, 20, 0.764),rgba(0, 0, 0, 0.721)),url("../Images/2202758.jpg");
+    min-height: calc(100vh - 78px);
+    background-size: cover;
+    background-position: center;
+}
+
+.landing-serv .con{
+    background-color: var(--navbar-color); 
+    border-radius: 10px;
+    box-shadow:0 15px 30px #03173280;
+    position: relative;
+    overflow: hidden;
+    transition: .3s;
+    /* margin: 5px; */
+
+}
+
+.landing-serv .con:hover{
+    transform: translateY(-4px);
+    z-index: 3;
+}
+
+.landing-serv .con::before{
+    content: " ";
+    position: absolute;
+    background: #196ae6;
+    width: 8px;
+    height: 200px;
+    top: -3px;
+    left: -2px;
+    overflow: hidden;
+}
+
+.row p{
+    color: #dadcd8;
+    font-size: 19px;
+    font-weight: lighter;
+}
